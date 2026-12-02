@@ -372,5 +372,9 @@ const btn=document.getElementById('copy');
 btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('ptext').textContent.replace(/^"|"$/g,''));btn.textContent='ተቀድቷል ✓'}catch(e){btn.textContent='ጽሑፉን መርጠው ኮፒ ያድርጉ'}setTimeout(()=>btn.textContent='ፕሮምፕቱን ኮፒ አድርግ',2500)});
 }
 </script>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
