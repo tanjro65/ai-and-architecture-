@@ -1,0 +1,6 @@
+shot,start_s,dur_s,beat,narration_words,shot_size,camera,subject,action,in_world_text,fx,grade,sfx,notes
+1,0.0,2.0,hook,"[first clause]",CU,push-in fast,heavy object,swings toward hero,,smear+speed lines,bright blue,whoosh+metal,
+2,2.0,1.0,hook,"[clause]",MCU low angle,static drift,antagonist,grins mid-swing,,,bright blue,grunt,
+3,3.0,2.3,hook,"[clause]",WS,glide,stadium,crowd watching,,,bright blue,crowd bed,
+4,5.3,1.1,hook,"[clause]",MCU,static drift,hero,stone-faced,,,bright blue,,
+5,6.4,0.1,hook,—,stylised,—,silhouettes,contact,,IMPACT FRAME x3,ink/cream,SILENCE then BOOM,

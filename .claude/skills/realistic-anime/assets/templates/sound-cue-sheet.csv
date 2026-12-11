@@ -1,0 +1,11 @@
+cue,time_s,layer,description,level_db,pan,notes
+1,0.00,music,tense pulse bed starts,-18,C,ducks under voice
+2,0.00,sfx,whoosh of swinging object,-8,L>R,
+3,6.30,silence,ABSOLUTE SILENCE 4 frames,-inf,,before impact
+4,6.43,stinger,sub boom 50Hz + crack,0,C,on impact frame
+5,6.50,stinger,sustained tonal "time-freeze" ~350Hz 2s,-6,C,narrator silent
+6,26.40,silence,audio blackout 5 frames,-inf,,"[time] earlier" cut
+7,98.70,music,music pulled down -10dB,-30,C,tension through emptiness
+8,99.40,silence,ABSOLUTE SILENCE 6 frames,-inf,,before climax
+9,99.80,stinger,huge low hit,0,C,impact frame
+10,99.90,sfx,thin high ring ~3.4kHz 1.3s,-12,C,matches the narrator's metaphor
