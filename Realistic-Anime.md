@@ -1,8 +1,10 @@
 # Realistic Anime: "What If" Animated Story Video Production Guide
 
-Everything from the production kit in one file: guides, templates, the reference-video analysis, tools (full source) and the documentation of the matching open-source skills.
+Everything from the production kit in one file: guides for **short (≤ 2 min) and long (8–20 min)** videos, templates, the reference-video analysis, tools (full source) and the documentation of the matching open-source skills.
 
 > Images (shot sheets, spectrograms, impact-frame examples) and the skills' full source code are in `what-if-video-production-kit.zip`. Use the reference video for **method** only. Your story, characters and names must be your own.
+
+**Making a long video?** Read Parts 1–6 for the style, then **Part 7 (Long-form video)** and use the **Part 9** template.
 
 ## Contents
 
@@ -12,27 +14,29 @@ Everything from the production kit in one file: guides, templates, the reference
 - [Part 4: Visuals and editing](#part-4-visuals-and-editing)
 - [Part 5: Sound design](#part-5-sound-design)
 - [Part 6: QA checklist](#part-6-qa-checklist)
-- [Part 7: Template: script beat sheet](#part-7-template-script-beat-sheet)
-- [Part 8: Template: shot list (CSV)](#part-8-template-shot-list-csv)
-- [Part 9: Template: sound cue sheet (CSV)](#part-9-template-sound-cue-sheet-csv)
-- [Part 10: Reference video analysis](#part-10-reference-video-analysis)
-- [Part 11: Reference transcript (study only, do not reuse)](#part-11-reference-transcript-study-only-do-not-reuse)
-- [Part 12: Tool: analyze_video.py](#part-12-tool-analyzevideopy)
-- [Part 13: Tool: impact_frames.py](#part-13-tool-impactframespy)
-- [Part 14: Tool: master_loudness.sh](#part-14-tool-masterloudnesssh)
-- [Part 15: Matching GitHub skills (index)](#part-15-matching-github-skills-index)
-- [Part 16: Skill: what-if-story-scripts (SKILL.md)](#part-16-skill-what-if-story-scripts-skillmd)
-- [Part 17: what-if-story-scripts: idea engine](#part-17-what-if-story-scripts-idea-engine)
-- [Part 18: what-if-story-scripts: hook checklist](#part-18-what-if-story-scripts-hook-checklist)
-- [Part 19: what-if-story-scripts: structure](#part-19-what-if-story-scripts-structure)
-- [Part 20: what-if-story-scripts: style guide](#part-20-what-if-story-scripts-style-guide)
-- [Part 21: what-if-story-scripts: styles](#part-21-what-if-story-scripts-styles)
-- [Part 22: Skill: claude-animated-shorts (SKILL.md)](#part-22-skill-claude-animated-shorts-skillmd)
-- [Part 23: claude-animated-shorts: STYLE_BIBLE](#part-23-claude-animated-shorts-stylebible)
-- [Part 24: claude-animated-shorts: sound cues](#part-24-claude-animated-shorts-sound-cues)
-- [Part 25: Skill: cartoon-3d-short (VUXXE fork) (SKILL.md)](#part-25-skill-cartoon-3d-short-vuxxe-fork-skillmd)
-- [Part 26: Impact-frame shader (linear, Godot)](#part-26-impact-frame-shader-linear-godot)
-- [Part 27: Impact-frame shader (radial, Godot)](#part-27-impact-frame-shader-radial-godot)
+- [Part 7: Long-form video (8–20 minutes)](#part-7-long-form-video-820-minutes)
+- [Part 8: Template: script beat sheet (short)](#part-8-template-script-beat-sheet-short)
+- [Part 9: Template: long-form beat sheet (10 min)](#part-9-template-long-form-beat-sheet-10-min)
+- [Part 10: Template: shot list (CSV)](#part-10-template-shot-list-csv)
+- [Part 11: Template: sound cue sheet (CSV)](#part-11-template-sound-cue-sheet-csv)
+- [Part 12: Reference video analysis](#part-12-reference-video-analysis)
+- [Part 13: Reference transcript (study only, do not reuse)](#part-13-reference-transcript-study-only-do-not-reuse)
+- [Part 14: Tool: analyze_video.py](#part-14-tool-analyzevideopy)
+- [Part 15: Tool: impact_frames.py](#part-15-tool-impactframespy)
+- [Part 16: Tool: master_loudness.sh](#part-16-tool-masterloudnesssh)
+- [Part 17: Matching GitHub skills (index)](#part-17-matching-github-skills-index)
+- [Part 18: Skill: what-if-story-scripts (SKILL.md)](#part-18-skill-what-if-story-scripts-skillmd)
+- [Part 19: what-if-story-scripts: idea engine](#part-19-what-if-story-scripts-idea-engine)
+- [Part 20: what-if-story-scripts: hook checklist](#part-20-what-if-story-scripts-hook-checklist)
+- [Part 21: what-if-story-scripts: structure](#part-21-what-if-story-scripts-structure)
+- [Part 22: what-if-story-scripts: style guide](#part-22-what-if-story-scripts-style-guide)
+- [Part 23: what-if-story-scripts: styles](#part-23-what-if-story-scripts-styles)
+- [Part 24: Skill: claude-animated-shorts (SKILL.md)](#part-24-skill-claude-animated-shorts-skillmd)
+- [Part 25: claude-animated-shorts: STYLE_BIBLE](#part-25-claude-animated-shorts-stylebible)
+- [Part 26: claude-animated-shorts: sound cues](#part-26-claude-animated-shorts-sound-cues)
+- [Part 27: Skill: cartoon-3d-short (VUXXE fork) (SKILL.md)](#part-27-skill-cartoon-3d-short-vuxxe-fork-skillmd)
+- [Part 28: Impact-frame shader (linear, Godot)](#part-28-impact-frame-shader-linear-godot)
+- [Part 29: Impact-frame shader (radial, Godot)](#part-29-impact-frame-shader-radial-godot)
 
 ---
 
@@ -55,7 +59,8 @@ Everything needed to make a narrated, fast-cut **"What if…"** animated story v
 | 3 | `guides/03-VISUALS-AND-EDITING.md` | Look, characters, camera, impact frames, cutting rhythm, in-world text |
 | 4 | `guides/04-SOUND-DESIGN.md` | Voices, music bed, SFX, silence drops, stingers, the "ring" tail, mastering |
 | 5 | `guides/05-QA-CHECKLIST.md` | Pass/fail checks before you publish |
-| — | `templates/` | Fill-in beat sheet, shot list (CSV) and sound cue sheet (CSV) |
+| 6 | `guides/06-LONG-FORM-VIDEO.md` | **Long videos (8–20 min):** chapter structure, re-hooks every 60–90 s, a 10-min beat map, pacing map, leitmotifs, character arcs, a production plan |
+| — | `templates/` | Fill-in beat sheet (short), **long-form beat sheet (10 min)**, shot list (CSV) and sound cue sheet (CSV) |
 | — | `reference-analysis/` | The full measured breakdown of the reference video: shot sheets, spectrograms, metrics |
 | — | `tools/` | `analyze_video.py` (measure any video), `impact_frames.py` (add anime impact frames), `master_loudness.sh` (−14 LUFS / −1 dBTP master) |
 | — | `github-skills/` | Open-source (MIT) Claude skills and code that match this style, with an install guide |
@@ -411,7 +416,173 @@ Run `python3 tools/analyze_video.py final.mp4 --out qa/` and check:
 
 ---
 
-## Part 7: Template: script beat sheet
+## Part 7: Long-form video (8–20 minutes)
+
+*Source file: `guides/06-LONG-FORM-VIDEO.md`*
+
+### 06: Long-Form Video (8–20 minutes)
+
+The other guides are tuned to the measured ~2-minute reference. This guide adapts the same style (second-person "What if" story, 2D characters in a 3D world, anime impact frames, a silence-driven sound mix) to long videos.
+
+> The numbers here are **production guidelines**, not measurements of the reference video. After your first long video, measure it with `tools/analyze_video.py` and check YouTube's audience-retention graph to tune them.
+
+---
+
+#### 1. What changes from short to long
+
+| Element | Short (≤ 2 min, measured reference) | Long (8–20 min) |
+|---|---|---|
+| Median shot | ~1.0 s | **1.5–3 s** overall; drop to ~1 s only inside action bursts |
+| Cuts per minute | ~45 | **20–35** on average; 45+ only in action/climax sequences |
+| Hooks | 1 cold open | Cold open **plus a re-hook every 60–90 s** and a strong turn at every chapter change |
+| Structure | 1 arc | **3–5 chapters**, each with its own goal, setback and mini-payoff, inside one big arc |
+| Impact frames | 3 total | **About 1 per chapter climax** plus 1–2 at the final climax (5–8 total for 12 min) |
+| Narration pace | ~225 wpm | **150–175 wpm**. Leave room for scenes to play. |
+| Dialogue | 1 antagonist burst | Real scenes: 2–4 characters talking, with the narrator bridging between them |
+| Characters | Hero + 4 "stat cards" | Hero, mentor, antagonist, **1–2 allies with small arcs**, and a rival who changes sides or deepens |
+| Music | 1 bed, swapped per act | **A theme per character/place** (leitmotifs) and a different cue per chapter |
+| Silence | 3 short gaps | Short gaps before hits **plus 5–15 s "breathing" scenes** (ambience only) after big moments |
+| Ending | Open loop | Main payoff resolved, **plus** a sequel hook |
+
+---
+
+#### 2. Long-form story structure
+
+**One big question carries the whole video** (e.g. "Can the weakest student win the finals?"). Each chapter answers a smaller question and opens the next one.
+
+##### Beat map: 10-minute version (scale proportionally for 8–20 min)
+
+| Time | Section | Job | Re-hook at the end |
+|---|---|---|---|
+| 0:00–0:45 | **Cold open** | The most spectacular moment from the climax (or near it), cut off right before the outcome | "But to understand how you got here… go back ten years." |
+| 0:45–2:30 | **Ch. 1: Origin / the condition** | How the hero got the power or burden. Mentor introduced. The cost shown (pain, isolation). First science fact. | The hero enters the world where the cost becomes humiliating |
+| 2:30–4:30 | **Ch. 2: Humiliation and the world** | The new place, the rules, the rivals (each with a superhuman fact), the hero at the bottom. An ally appears. | The antagonist sets the deadline/stakes ("Finals in 21 days") |
+| 4:30–6:30 | **Ch. 3: Training / hidden strength** | Montage. Small secret wins nobody sees. The ally discovers the secret. Midpoint: a **false victory** or reveal. | The secret gets out, or the hero gets hurt |
+| 6:30–7:45 | **Ch. 4: Collapse ("all is lost")** | The hero loses something (the mentor's health, the ally's trust, eligibility). The quietest, slowest chapter. | A memory or lesson from the mentor reframes the burden |
+| 7:45–9:15 | **Ch. 5: Climax** | The final event. The **real science rule** decides it. Fastest cutting, silence drop, impact frames. | — |
+| 9:15–10:00 | **Resolution + sequel hook** | The crowd's reaction, the antagonist changed, the mentor scene, and a new mystery | "But the bands were never the heaviest thing your master gave you…" |
+
+**Midpoint rule:** something must change the *direction* of the story at ~50% (a reveal, a betrayal, a false victory). Without it, minutes 4–7 sag.
+
+**75% rule:** the darkest moment sits at ~65–75%, so the climax has somewhere to rise from.
+
+##### Re-hook toolkit (use one every 60–90 s)
+- **Open question:** "Nobody knew why the gate was locked from the outside."
+- **Foreshadowing:** "That chalk line would matter in exactly 21 days."
+- **Time stamp:** "Day 9." / "Two days before the finals."
+- **Contradiction:** "It should have been impossible. It wasn't."
+- **New number:** an escalating figure (weight, speed, rank, days left).
+- **Point of view switch:** a short scene from the antagonist's or ally's side.
+
+---
+
+#### 3. Chapters as mini-videos
+
+Each chapter follows the short-video formula on a smaller scale:
+1. **Chapter hook** (5–10 s): a strong image and a number.
+2. **Goal:** what the hero wants in this chapter.
+3. **Obstacle and escalation:** 2–3 steps.
+4. **Mini-payoff:** a win, a loss, or a reveal, with one impact frame or stinger.
+5. **Exit hook:** the question that pulls the viewer into the next chapter.
+
+Optional: a title card per chapter ("Chapter 3: The Thousand Steps"), drawn as an in-world sign, chalk on the ground or carved stone, to keep the "text lives in the world" rule.
+
+---
+
+#### 4. Pacing and editing for long videos
+
+##### Rhythm map (10-minute example, cuts per minute)
+```
+Cold open   ████████████████████  45   (action)
+Ch.1        ██████████            25   (setup, mentor scenes)
+Ch.2        ██████████████        30   (comedy/humiliation bursts)
+Ch.3        ████████████████      35   (montage)
+Ch.4        ██████                15   (slow, emotional: long takes, silence)
+Ch.5        ████████████████████  45+  (climax)
+End         ████████              20   (resolution)
+```
+
+##### Editing rules
+1. **Vary shot length on purpose.** Long takes (4–8 s) for emotion and dialogue, fast bursts for action and comedy. A constant 1-second rhythm over 10 minutes causes fatigue and drop-off.
+2. **Scenes, not just illustrations.** Let 30–90 s dialogue scenes play with shot-reverse-shot, reactions and pauses. The narrator steps back.
+3. **Montage sequences** for training or time passing: 8–20 shots to music, with almost no narration, ending on a number ("Day 21").
+4. **Breathing scenes** after each big chapter payoff: 5–15 s of ambience, a wide shot, slow camera, no voice.
+5. **Visual motifs that return:** the stamped band, the gate, the leaderboard, the thousand steps. Bring them back changed (rusted, broken, the name updated) to show progress.
+6. **Weather/grade arc across chapters:** bright (origin memory) → grey rain (humiliation) → dawn training light → night/storm (collapse) → clearing sky (climax) → sunset (resolution).
+7. **A cold open taken from the climax**, then use the *same shots* again in context later. The viewer recognises them, which rewards them for staying.
+
+##### Shot-count planning
+Roughly: 10 min ≈ 250–350 shots (vs ~93 for 2 min). Plan each chapter as its own shot list. Reuse sets and characters to keep the build realistic.
+
+---
+
+#### 5. Sound design for long videos
+
+| Element | Long-form rule |
+|---|---|
+| **Leitmotifs** | Give the hero, mentor and antagonist each a short melodic idea. Reuse and vary them: the hero's theme is weak and solo early, full orchestra at the climax. |
+| **Music per chapter** | A different cue for each chapter, with transitions on chapter cuts. Avoid one track looping for minutes. |
+| **Music-free stretches** | Use 20–40 s with no music in dialogue and emotional scenes (ambience + foley only). That makes the music hit harder when it returns. |
+| **Silence drops** | Keep the 3–8-frame absolute silence before every chapter climax hit, and a longer 1–3 s drop before the final climax. |
+| **Ambience beds** | Each location gets its own bed (stadium crowd, rain on cobblestones, bamboo wind, dojo fire crackle) so the viewer always knows where they are. |
+| **Voice** | Narrator at 150–175 wpm, warmer and more varied than in shorts. Real character performances in dialogue scenes. Consider a different voice actor per main character. |
+| **Loudness** | Still −14 LUFS integrated and ≤ −1 dBTP, but let the **loudness range widen to 6–10 LU**. Quiet scenes should be genuinely quieter than the climax (shorts use ~3 LU). |
+
+---
+
+#### 6. Character development
+
+| Character | Arc in a long video |
+|---|---|
+| Hero | Silent and enduring → tested and broken (Ch. 4) → chooses to carry the burden (climax) |
+| Mentor | Mysterious → revealed reason for the burden → passes on the final lesson |
+| Antagonist | Arrogant → threatened → humbled, with a moment of respect at the end (sets up a future ally) |
+| Ally | Mocks or doubts → discovers the secret → stands by the hero at the low point |
+| Crowd | Laughing → curious → silent → cheering. A "chorus" that shows how public opinion moves. |
+
+Give each named character **one visual signature** (colour, prop, silhouette) and **one verbal habit**, so they read instantly even in short cuts.
+
+---
+
+#### 7. Production plan for a 10-minute episode
+
+| Step | Short (2 min) | Long (10 min) |
+|---|---|---|
+| Script | 370 words | 1,500–1,750 words, written chapter by chapter |
+| Voice | 1 narrator + 1–2 lines | Narrator + 3–5 character voices |
+| Shots | ~90 | ~250–350 |
+| Sets | 3–4 | 6–10 (reuse them across chapters) |
+| Music cues | 3–4 | 8–12 + leitmotifs |
+| Build time (code route, first episode) | ~3 days | ~2–3 weeks; later episodes about 1 week once the world and cast exist |
+
+**Workflow tip:** produce chapter by chapter. Render and QA chapter 1 completely before building chapter 2. Each chapter is its own Remotion composition, joined at the end. Running the bundled skills once per chapter keeps each piece inside the length they were designed for.
+
+---
+
+#### 8. YouTube packaging for long videos
+- **Title:** keep the "What If You [extreme] for [time]?" pattern. Add "(Full Story)" or "Part 1" for series.
+- **Thumbnail:** the hero + the danger + one big number. Same style across episodes.
+- **First 30 s:** the cold open must make the viewer ask the big question.
+- **Chapters/timestamps:** add YouTube chapters that match your story chapters. The titles themselves can act as re-hooks.
+- **End screen:** link the next part, and end on the sequel hook while it plays.
+
+---
+
+#### 9. Long-form QA checklist (in addition to `05-QA-CHECKLIST.md`)
+- [ ] One big question stated in the first 45 s and answered at the climax
+- [ ] 3–5 chapters, each with a goal, an obstacle, a mini-payoff and an exit hook
+- [ ] A re-hook at least every 90 s (check the script with a stopwatch)
+- [ ] A direction change at ~50% and the lowest point at ~65–75%
+- [ ] Average shot length 1.5–3 s overall; fast bursts only in action
+- [ ] One impact frame per chapter climax max, and 1–2 at the final climax
+- [ ] At least 2 music-free stretches and 3+ breathing scenes
+- [ ] Each main character has a visual signature, a voice, and a theme
+- [ ] Loudness −14 LUFS, true peak ≤ −1 dBTP, LRA 6–10 LU
+- [ ] In YouTube Studio after publishing: find the retention dips and fix that type of moment in the next episode
+
+---
+
+## Part 8: Template: script beat sheet (short)
 
 *Source file: `templates/script-beat-sheet.md`*
 
@@ -441,7 +612,57 @@ Word count: ____ (≈185/min)   Hook score (02 checklist): __/10
 
 ---
 
-## Part 8: Template: shot list (CSV)
+## Part 9: Template: long-form beat sheet (10 min)
+
+*Source file: `templates/long-form-beat-sheet.md`*
+
+### Long-Form Beat Sheet: fill in (10 min ≈ 1,600 words at ~160 wpm)
+
+**Title:** What If You ____________________ for ______ ? (Full Story / Part __)
+**The big question (answered at the climax):** ________________________________________________
+**Condition (power):** ______________  **Hidden cost:** ______________  **Real science rule for the climax:** ______________
+
+#### Cast
+| Character | Role | Visual signature | Voice | Music theme | Arc (start → end) |
+|---|---|---|---|---|---|
+| Hero | | | (mostly silent) | | |
+| Mentor | | | | | |
+| Antagonist | | | | | |
+| Ally | | | | | |
+| Crowd/chorus | | — | — | — | laughing → cheering |
+
+#### Chapters
+| # | Time | Chapter title | Goal | Obstacles (2–3) | Mini-payoff (impact frame?) | Exit hook | Grade/weather | Music cue | Words |
+|---|---|---|---|---|---|---|---|---|---|
+| 0 | 0:00–0:45 | Cold open (from the climax) | — | — | cut before the outcome | "…go back ___ years." | | | ~110 |
+| 1 | 0:45–2:30 | | | | | | | | ~280 |
+| 2 | 2:30–4:30 | | | | | | | | ~320 |
+| 3 | 4:30–6:30 | | | | **Midpoint turn:** | | | | ~320 |
+| 4 | 6:30–7:45 | | | | **Lowest point:** | | | | ~180 |
+| 5 | 7:45–9:15 | Climax | | | science rule pays off + impact frames | — | | | ~260 |
+| 6 | 9:15–10:00 | Resolution + sequel hook | | | | sequel hook: | | | ~120 |
+
+#### Re-hook log (one every 60–90 s)
+| Time | Re-hook line | Type (question / foreshadow / time stamp / contradiction / number / POV switch) |
+|---|---|---|
+| 1:00 | | |
+| 2:15 | | |
+| 3:30 | | |
+| 4:45 | | |
+| 6:00 | | |
+| 7:15 | | |
+| 8:30 | | |
+
+#### Recurring motifs (how each comes back changed)
+| Motif | First appearance | Return 1 | Final return |
+|---|---|---|---|
+| | | | |
+
+Total words: ____   Chapters: __   Re-hooks: __   Impact frames planned: __
+
+---
+
+## Part 10: Template: shot list (CSV)
 
 *Source file: `templates/shot-list.csv`*
 
@@ -456,7 +677,7 @@ shot,start_s,dur_s,beat,narration_words,shot_size,camera,subject,action,in_world
 
 ---
 
-## Part 9: Template: sound cue sheet (CSV)
+## Part 11: Template: sound cue sheet (CSV)
 
 *Source file: `templates/sound-cue-sheet.csv`*
 
@@ -476,7 +697,7 @@ cue,time_s,layer,description,level_db,pan,notes
 
 ---
 
-## Part 10: Reference video analysis
+## Part 12: Reference video analysis
 
 *Source file: `reference-analysis/VIDEO_ANALYSIS.md`*
 
@@ -668,7 +889,7 @@ Matched by searching GitHub. Star counts and descriptions as of 2026-12-11.
 
 ---
 
-## Part 11: Reference transcript (study only, do not reuse)
+## Part 13: Reference transcript (study only, do not reuse)
 
 *Source file: `reference-analysis/transcript.txt`*
 
@@ -714,7 +935,7 @@ Matched by searching GitHub. Star counts and descriptions as of 2026-12-11.
 
 ---
 
-## Part 12: Tool: analyze_video.py
+## Part 14: Tool: analyze_video.py
 
 *Source file: `tools/analyze_video.py`*
 
@@ -829,7 +1050,7 @@ if __name__ == "__main__":
 
 ---
 
-## Part 13: Tool: impact_frames.py
+## Part 15: Tool: impact_frames.py
 
 *Source file: `tools/impact_frames.py`*
 
@@ -938,7 +1159,7 @@ if __name__ == "__main__":
 
 ---
 
-## Part 14: Tool: master_loudness.sh
+## Part 16: Tool: master_loudness.sh
 
 *Source file: `tools/master_loudness.sh`*
 
@@ -958,7 +1179,7 @@ echo "Result:"; ffmpeg -hide_banner -i "$OUT" -af ebur128=peak=true -f null - 2>
 
 ---
 
-## Part 15: Matching GitHub skills (index)
+## Part 17: Matching GitHub skills (index)
 
 *Source file: `github-skills/README.md`*
 
@@ -994,7 +1215,7 @@ Then in Claude Code: *"Use the what-if story scripts skill to write a 2-minute s
 
 ---
 
-## Part 16: Skill: what-if-story-scripts (SKILL.md)
+## Part 18: Skill: what-if-story-scripts (SKILL.md)
 
 *Source file: `github-skills/what-if-story-scripts/SKILL.md`*
 *License: MIT © 2026 MageFromEarth (https://github.com/MageFromEarth/what-if-story-scripts)*
@@ -1112,7 +1333,7 @@ If the idea is generic, propose a sharper, more niche angle before continuing.
 
 ---
 
-## Part 17: what-if-story-scripts: idea engine
+## Part 19: what-if-story-scripts: idea engine
 
 *Source file: `github-skills/what-if-story-scripts/idea-engine.md`*
 *License: MIT © 2026 MageFromEarth (https://github.com/MageFromEarth/what-if-story-scripts)*
@@ -1167,7 +1388,7 @@ Recommend one. Do not claim an idea is "untouched" without evidence.
 
 ---
 
-## Part 18: what-if-story-scripts: hook checklist
+## Part 20: what-if-story-scripts: hook checklist
 
 *Source file: `github-skills/what-if-story-scripts/hook-checklist.md`*
 *License: MIT © 2026 MageFromEarth (https://github.com/MageFromEarth/what-if-story-scripts)*
@@ -1199,7 +1420,7 @@ A hook is the first 15-45 seconds. It must contain a concrete image and an open 
 
 ---
 
-## Part 19: what-if-story-scripts: structure
+## Part 21: what-if-story-scripts: structure
 
 *Source file: `github-skills/what-if-story-scripts/structure.md`*
 *License: MIT © 2026 MageFromEarth (https://github.com/MageFromEarth/what-if-story-scripts)*
@@ -1235,7 +1456,7 @@ Every 30-45 seconds there should be a new question, reversal, reveal or image. M
 
 ---
 
-## Part 20: what-if-story-scripts: style guide
+## Part 22: what-if-story-scripts: style guide
 
 *Source file: `github-skills/what-if-story-scripts/style-guide.md`*
 *License: MIT © 2026 MageFromEarth (https://github.com/MageFromEarth/what-if-story-scripts)*
@@ -1275,7 +1496,7 @@ Every 30-45 seconds there should be a new question, reversal, reveal or image. M
 
 ---
 
-## Part 21: what-if-story-scripts: styles
+## Part 23: what-if-story-scripts: styles
 
 *Source file: `github-skills/what-if-story-scripts/styles.md`*
 *License: MIT © 2026 MageFromEarth (https://github.com/MageFromEarth/what-if-story-scripts)*
@@ -1320,7 +1541,7 @@ Ask the user to describe the tone, setting and ending feel in one sentence, then
 
 ---
 
-## Part 22: Skill: claude-animated-shorts (SKILL.md)
+## Part 24: Skill: claude-animated-shorts (SKILL.md)
 
 *Source file: `github-skills/claude-animated-shorts/SKILL.md`*
 *License: MIT © 2026 Mr omi (https://github.com/mromidev/claude-animated-shorts)*
@@ -1494,7 +1715,7 @@ lighting 5-6, ink 6, textures 5-6, characters 7, depth 6-7, composition 6-7 (fro
 
 ---
 
-## Part 23: claude-animated-shorts: STYLE_BIBLE
+## Part 25: claude-animated-shorts: STYLE_BIBLE
 
 *Source file: `github-skills/claude-animated-shorts/references/STYLE_BIBLE.md`*
 *License: MIT © 2026 Mr omi (https://github.com/mromidev/claude-animated-shorts)*
@@ -1546,7 +1767,7 @@ Private study only. Videos: vids/ (720p, original EN audio), transcripts: tx/, p
 
 ---
 
-## Part 24: claude-animated-shorts: sound cues
+## Part 26: claude-animated-shorts: sound cues
 
 *Source file: `github-skills/claude-animated-shorts/templates/audio/cues.md`*
 *License: MIT © 2026 Mr omi (https://github.com/mromidev/claude-animated-shorts)*
@@ -1996,7 +2217,7 @@ Level convention: every EVENT has a naive level (LU vs the voice stem, as the ev
 
 ---
 
-## Part 25: Skill: cartoon-3d-short (VUXXE fork) (SKILL.md)
+## Part 27: Skill: cartoon-3d-short (VUXXE fork) (SKILL.md)
 
 *Source file: `github-skills/cartoon-3d-short-vuxxe/SKILL.md`*
 *License: MIT © 2026 Mr omi, fork by VUXXE (https://github.com/VUXXE/cartoon-3d-short)*
@@ -2228,7 +2449,7 @@ story lives in story.ts / build.ts layout / cast.ts roles.
 
 ---
 
-## Part 26: Impact-frame shader (linear, Godot)
+## Part 28: Impact-frame shader (linear, Godot)
 
 *Source file: `github-skills/shader-impact-frames/shaders/impact_frames.gdshader`*
 *License: MIT © 2026 Profesor Shader (https://github.com/profesorshader/shader-impact-frames)*
@@ -2348,7 +2569,7 @@ void fragment() {
 
 ---
 
-## Part 27: Impact-frame shader (radial, Godot)
+## Part 29: Impact-frame shader (radial, Godot)
 
 *Source file: `github-skills/shader-impact-frames/shaders/impact_frames_radial.gdshader`*
 *License: MIT © 2026 Profesor Shader (https://github.com/profesorshader/shader-impact-frames)*
